@@ -9,7 +9,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=1000&lines=CSE+(AIML)+Student+%40+CBIT+Hyderabad;AI%2FML+Enthusiast+%7C+Python+%7C+Machine+Learning;DSA+in+C%2B%2B+%7C+SQL+%7C+Web+Development;Building+Real-World+AI+%26+Software+Projects;Graduating+in+2028+%7C+Open+to+Opportunities&repeat=true" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=1000&lines=CSE+(AIML)+Student+%40+CBIT+Hyderabad;AI%2FML+Enthusiast+%7C+Python+%7C+Machine+Learning+%7C+Deep+Learning;DSA+in+Java%2B%2B+%7C+SQL+%7C+Web+Development;Building+Real-World+AI+%26+Software+Projects;Graduating+in+2028+%7C+Open+to+Opportunities&repeat=true" />
 </p>
 
 <p align="center">
